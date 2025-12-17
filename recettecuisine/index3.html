@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter une recette</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Ajouter une recette</h2>
+    <form action="ajouter_recette.php" method="post" enctype="multipart/form-data">
+      <input type="text" name="nom_recette" placeholder="Nom de la recette" required>
+      <input type="text" name="ingredient" placeholder="Les ingredients requis" required>
+  <input type="file" name="image" accept="image/*">
+      <input type="text" name="etapes" placeholder="Les étapes de la recette" required>
+      <button type="submit">Ajouter la recette</button>
+    </form>
+  </div>
+    <a href="index2.html">Ajouter un utilisateur</a>
+</body>
+</html>
